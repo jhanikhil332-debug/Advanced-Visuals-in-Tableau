@@ -1,0 +1,1499 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2' inline='true' name='federated.1l1ct0l1wd6dxo1afj4jp007lzhe' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2' name='textscan.1vbzwt7033eoem1054qje1scrk2x'>
+            <connection class='textscan' directory='C:/Users/HP/Downloads' filename='Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1vbzwt7033eoem1054qje1scrk2x' name='Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv' table='[Healthcare_Advanced_Tableau_Assignment_Dataset_v2#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='PatientID' ordinal='0' />
+            <column datatype='integer' name='Age' ordinal='1' />
+            <column datatype='string' name='Gender' ordinal='2' />
+            <column datatype='string' name='Region' ordinal='3' />
+            <column datatype='date' name='AdmissionDate' ordinal='4' />
+            <column datatype='date' name='DischargeDate' ordinal='5' />
+            <column datatype='string' name='Department' ordinal='6' />
+            <column datatype='string' name='Diagnosis' ordinal='7' />
+            <column datatype='real' name='TreatmentCost' ordinal='8' />
+            <column datatype='string' name='InsuranceType' ordinal='9' />
+            <column datatype='string' name='Outcome' ordinal='10' />
+            <column datatype='string' name='Readmission' ordinal='11' />
+            <column datatype='integer' name='SatisfactionScore' ordinal='12' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PatientID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PatientID]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>PatientID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Age]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>Age</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AdmissionDate</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[AdmissionDate]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>AdmissionDate</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DischargeDate</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[DischargeDate]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>DischargeDate</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Department</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Department]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>Department</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Diagnosis</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Diagnosis]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>Diagnosis</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TreatmentCost</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TreatmentCost]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>TreatmentCost</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>InsuranceType</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[InsuranceType]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>InsuranceType</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Outcome</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Outcome]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>Outcome</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Readmission</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Readmission]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>Readmission</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SatisfactionScore</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[SatisfactionScore]</local-name>
+            <parent-name>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv]</parent-name>
+            <remote-alias>SatisfactionScore</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Admission Date' datatype='date' name='[AdmissionDate]' role='dimension' type='ordinal' />
+      <column datatype='integer' name='[Age]' role='measure' type='quantitative' />
+      <column caption='Male Count ' datatype='integer' name='[Calculation_0168843549437952]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Gender] = &quot;Male&quot; THEN 1 END' />
+      </column>
+      <column caption='Female Count ' datatype='integer' name='[Calculation_0168843549863937]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Gender] = &quot;Female&quot; THEN -1 END' />
+      </column>
+      <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+      <column caption='Discharge Date' datatype='date' name='[DischargeDate]' role='dimension' type='ordinal' />
+      <column caption='Insurance Type' datatype='string' name='[InsuranceType]' role='dimension' type='nominal' />
+      <column caption='Patient ID' datatype='string' name='[PatientID]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+      <column caption='Satisfaction Score' datatype='integer' name='[SatisfactionScore]' role='measure' type='quantitative' />
+      <column caption='Treatment Cost' datatype='real' name='[TreatmentCost]' role='measure' type='quantitative' />
+      <column caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv' datatype='table' name='[__tableau_internal_object_id__].[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]' role='measure' type='quantitative' />
+      <column-instance column='[Age]' derivation='Avg' name='[avg:Age:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+      <column-instance column='[SatisfactionScore]' derivation='Sum' name='[sum:SatisfactionScore:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[TreatmentCost]' derivation='Sum' name='[sum:TreatmentCost:qk]' pivot='key' type='quantitative' />
+      <group caption='Action (Department)' hidden='true' name='[Action (Department)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Department]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Department,Region)' hidden='true' name='[Action (Department,Region)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Department]' />
+          <groupfilter function='level-members' level='[Region]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/HP/AppData/Local/Temp/TableauTemp/#TableauTemp_1ev8qnl1la93rp1a8ogcb118huin.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/09/2026 01:31:47 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>PatientID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[PatientID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PatientID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1000</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Age</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>68</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gender</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>AdmissionDate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[AdmissionDate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>AdmissionDate</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>341</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DischargeDate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[DischargeDate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DischargeDate</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>335</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Department</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Department]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Department</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Diagnosis</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Diagnosis]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Diagnosis</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TreatmentCost</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[TreatmentCost]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TreatmentCost</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>InsuranceType</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[InsuranceType]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>InsuranceType</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Outcome</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Outcome]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Outcome</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Readmission</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Readmission]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Readmission</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SatisfactionScore</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[SatisfactionScore]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SatisfactionScore</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Department:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Cardiology&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Orthopedics&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Oncology&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Neurology&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;Pediatrics&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;General Medicine&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[avg:Age:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:SatisfactionScore:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv' id='Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv_8C9109CBDC20476581045205755D48E7'>
+            <properties context=''>
+              <relation connection='textscan.1vbzwt7033eoem1054qje1scrk2x' name='Healthcare_Advanced_Tableau_Assignment_Dataset_v2.csv' table='[Healthcare_Advanced_Tableau_Assignment_Dataset_v2#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='PatientID' ordinal='0' />
+                  <column datatype='integer' name='Age' ordinal='1' />
+                  <column datatype='string' name='Gender' ordinal='2' />
+                  <column datatype='string' name='Region' ordinal='3' />
+                  <column datatype='date' name='AdmissionDate' ordinal='4' />
+                  <column datatype='date' name='DischargeDate' ordinal='5' />
+                  <column datatype='string' name='Department' ordinal='6' />
+                  <column datatype='string' name='Diagnosis' ordinal='7' />
+                  <column datatype='real' name='TreatmentCost' ordinal='8' />
+                  <column datatype='string' name='InsuranceType' ordinal='9' />
+                  <column datatype='string' name='Outcome' ordinal='10' />
+                  <column datatype='string' name='Readmission' ordinal='11' />
+                  <column datatype='integer' name='SatisfactionScore' ordinal='12' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_B9C75584FE124D1088FC35E8D7D6C5D3]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 5' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 2 (generated)' name='[Action2_E5DF2BDEA7D4468AB8EBB807A09184AA]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 4' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 3 (generated)' name='[Action3_AA52821AFD894D6EB4CB5956EE43BBAA]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 1' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2' name='federated.1l1ct0l1wd6dxo1afj4jp007lzhe' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l1ct0l1wd6dxo1afj4jp007lzhe'>
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column caption='Treatment Cost' datatype='real' name='[TreatmentCost]' role='measure' type='quantitative' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[TreatmentCost]' derivation='Sum' name='[sum:TreatmentCost:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department)]'>
+            <groupfilter function='level-members' level='[Department]' user:ui-action-filter='[Action2_E5DF2BDEA7D4468AB8EBB807A09184AA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk]' palette='orange_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk]</rows>
+        <cols>([federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk] / [federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Region:nk])</cols>
+      </table>
+      <simple-id uuid='{FBC5C128-85F3-448C-A2EE-C0821A659CA8}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2' name='federated.1l1ct0l1wd6dxo1afj4jp007lzhe' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l1ct0l1wd6dxo1afj4jp007lzhe'>
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column caption='Satisfaction Score' datatype='integer' name='[SatisfactionScore]' role='measure' type='quantitative' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[SatisfactionScore]' derivation='Sum' name='[sum:SatisfactionScore:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:SatisfactionScore:qk]' palette='green_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:SatisfactionScore:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:SatisfactionScore:qk]</rows>
+        <cols>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]</cols>
+      </table>
+      <simple-id uuid='{2B9F47EC-6F42-4C7D-AA1A-1B38CB837C07}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2' name='federated.1l1ct0l1wd6dxo1afj4jp007lzhe' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l1ct0l1wd6dxo1afj4jp007lzhe'>
+            <column caption='Admission Date' datatype='date' name='[AdmissionDate]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column caption='Treatment Cost' datatype='real' name='[TreatmentCost]' role='measure' type='quantitative' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[TreatmentCost]' derivation='Sum' name='[rank:sum:TreatmentCost:qk:2]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Department]' ordering-type='Field' rank-options='Competition,Descending' type='Rank' />
+            </column-instance>
+            <column-instance column='[AdmissionDate]' derivation='Month-Trunc' name='[tmn:AdmissionDate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[rank:sum:TreatmentCost:qk:2]</rows>
+        <cols>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[tmn:AdmissionDate:qk]</cols>
+      </table>
+      <simple-id uuid='{E47877A1-079F-47A7-B985-1C1E0E04C534}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2' name='federated.1l1ct0l1wd6dxo1afj4jp007lzhe' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l1ct0l1wd6dxo1afj4jp007lzhe'>
+            <column caption='Male Count ' datatype='integer' name='[Calculation_0168843549437952]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [Gender] = &quot;Male&quot; THEN 1 END' />
+            </column>
+            <column caption='Female Count ' datatype='integer' name='[Calculation_0168843549863937]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [Gender] = &quot;Female&quot; THEN -1 END' />
+            </column>
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0168843549437952]' derivation='Sum' name='[sum:Calculation_0168843549437952:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0168843549863937]' derivation='Sum' name='[sum:Calculation_0168843549863937:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department)]'>
+            <groupfilter function='level-members' level='[Department]' user:ui-action-filter='[Action1_B9C75584FE124D1088FC35E8D7D6C5D3]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department,Region)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action3_AA52821AFD894D6EB4CB5956EE43BBAA]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Department]' />
+              <groupfilter function='level-members' level='[Region]' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department,Region)]</column>
+            <column>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:Calculation_0168843549863937:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:Calculation_0168843549437952:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]</rows>
+        <cols>([federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:Calculation_0168843549863937:qk] + [federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:Calculation_0168843549437952:qk])</cols>
+      </table>
+      <simple-id uuid='{C05B0AB0-D789-4933-B9BF-0D0883AA4C19}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2' name='federated.1l1ct0l1wd6dxo1afj4jp007lzhe' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l1ct0l1wd6dxo1afj4jp007lzhe'>
+            <column datatype='integer' name='[Age]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column caption='Treatment Cost' datatype='real' name='[TreatmentCost]' role='measure' type='quantitative' />
+            <column-instance column='[Age]' derivation='Avg' name='[avg:Age:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[TreatmentCost]' derivation='Sum' name='[sum:TreatmentCost:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department)]'>
+            <groupfilter function='level-members' level='[Department]' user:ui-action-filter='[Action2_E5DF2BDEA7D4468AB8EBB807A09184AA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department,Region)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action3_AA52821AFD894D6EB4CB5956EE43BBAA]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Department]' />
+              <groupfilter function='level-members' level='[Region]' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department)]</column>
+            <column>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[Action (Department,Region)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[avg:Age:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[avg:Age:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk] + [federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[avg:Age:qk])</rows>
+        <cols>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]</cols>
+      </table>
+      <simple-id uuid='{D9F8C7BA-BEDB-44FA-AEF4-69B729870324}' />
+    </worksheet>
+    <worksheet name='Sheet 6'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2' name='federated.1l1ct0l1wd6dxo1afj4jp007lzhe' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l1ct0l1wd6dxo1afj4jp007lzhe'>
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Diagnosis]' role='dimension' type='nominal' />
+            <column caption='Treatment Cost' datatype='real' name='[TreatmentCost]' role='measure' type='quantitative' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Diagnosis]' derivation='None' name='[none:Diagnosis:nk]' pivot='key' type='nominal' />
+            <column-instance column='[TreatmentCost]' derivation='Sum' name='[sum:TreatmentCost:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' />
+              <lod column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Diagnosis:nk]' />
+              <lod column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{B5466D1C-48C8-42A8-9E89-A2A366BD584C}' />
+    </worksheet>
+    <worksheet name='Sheet 7'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Healthcare_Advanced_Tableau_Assignment_Dataset_v2' name='federated.1l1ct0l1wd6dxo1afj4jp007lzhe' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l1ct0l1wd6dxo1afj4jp007lzhe'>
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column caption='Satisfaction Score' datatype='integer' name='[SatisfactionScore]' role='measure' type='quantitative' />
+            <column caption='Treatment Cost' datatype='real' name='[TreatmentCost]' role='measure' type='quantitative' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[SatisfactionScore]' derivation='Sum' name='[sum:SatisfactionScore:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[TreatmentCost]' derivation='Sum' name='[sum:TreatmentCost:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:SatisfactionScore:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:SatisfactionScore:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk] + [federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:SatisfactionScore:qk])</rows>
+        <cols>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]</cols>
+      </table>
+      <simple-id uuid='{6BB68D29-338F-4FF4-BAC8-AF5C83585594}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='1600' maxwidth='1700' minheight='1000' minwidth='900' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98400' id='22' param='vert' type-v2='layout-flow' w='98992' x='504' y='800'>
+            <zone h='5800' id='23' type-v2='title' w='98992' x='504' y='800'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='92600' id='19' param='horz' type-v2='layout-flow' w='98992' x='504' y='6600'>
+              <zone h='92600' id='16' param='horz' type-v2='layout-flow' w='88916' x='504' y='6600'>
+                <zone h='92600' id='5' type-v2='layout-basic' w='88916' x='504' y='6600'>
+                  <zone h='92600' id='3' name='Sheet 1' w='44476' x='44944' y='6600'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='40558' id='14' name='Sheet 5' w='44440' x='504' y='6600'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='52042' id='17' name='Sheet 4' w='44440' x='504' y='47158'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone fixed-size='160' h='92600' id='18' is-fixed='true' param='vert' type-v2='layout-flow' w='10076' x='89420' y='6600'>
+                <zone h='18400' id='20' name='Sheet 4' pane-specification-id='1' param='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' type-v2='color' w='10076' x='89420' y='6600'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1000' minheight='1000' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='25' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98400' id='24' param='vert' type-v2='layout-flow' w='98992' x='504' y='800'>
+                <zone h='5800' id='23' type-v2='title' w='98992' x='504' y='800'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='40558' id='14' is-fixed='true' name='Sheet 5' w='44440' x='504' y='6600'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='92600' id='3' is-fixed='true' name='Sheet 1' w='44476' x='44944' y='6600'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='52042' id='17' is-fixed='true' name='Sheet 4' w='44440' x='504' y='47158'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='18400' id='20' name='Sheet 4' pane-specification-id='1' param='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' type-v2='color' w='10076' x='89420' y='6600'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{192FC6AA-9442-49FE-995D-FB00D1BF7E81}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{186B2BBB-109E-461C-9C3F-B7FF9D255379}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:SatisfactionScore:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{58B3AB74-6AC7-4908-B437-3C238DE1B81C}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{6EAE8D01-7A43-419A-9CB0-F9DECBCE2D2A}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{82DB85F3-EBF0-4776-8906-D835E27CC5C5}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EDDEC57F-C8C9-4D6C-B5FD-A1D35DFE7AAD}' />
+    </window>
+    <window class='worksheet' name='Sheet 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[none:Department:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C771B348-4F2A-4A07-BCC4-BCB9DA86130F}' />
+    </window>
+    <window class='worksheet' name='Sheet 7'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F0BEE258-4708-47A1-8A5F-5B3584371E7B}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 1'>
+          <zoom type='entire-view' />
+          <selection-collection>
+            <node-selection select-tuples='false'>
+              <oriented-node-reference orientation='vertical'>
+                <node-reference>
+                  <axis>[federated.1l1ct0l1wd6dxo1afj4jp007lzhe].[sum:TreatmentCost:qk]</axis>
+                </node-reference>
+                <page-reference />
+              </oriented-node-reference>
+            </node-selection>
+          </selection-collection>
+        </viewpoint>
+        <viewpoint name='Sheet 4' />
+        <viewpoint name='Sheet 5'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='17' />
+      <simple-id uuid='{2C6593C2-03EE-415E-A8F0-21F3BA910F46}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
